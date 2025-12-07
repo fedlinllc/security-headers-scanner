@@ -1,0 +1,12 @@
+name = "security-headers-scanner"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Optional: Add your account_id here
+# account_id = "your-account-id"
+
+# Optional: Custom domain routing
+# [routes]
+# pattern = "api.yourdomain.com/scan*"
+# zone_id = "your-zone-id"
+
