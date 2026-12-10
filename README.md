@@ -6,7 +6,7 @@
 
 A Cloudflare Worker that analyzes HTTP security headers using **Mozilla Observatory methodology**. Get instant letter grades (A+ through F) for any website's security posture.
 
-**Live Demo:** [fedlin.com](https://fedlin.com) — Try the scanner on the homepage.
+**Live Demo:** [fedlin.com/scan/security-headers](https://fedlin.com/scan/security-headers/)
 
 ---
 
